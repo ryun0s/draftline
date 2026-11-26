@@ -42,7 +42,7 @@ For local testing against your existing Firebase app, you can use an App Check d
 
 Gemini Nano requires **Chrome desktop 139+**, compatible hardware, and the browser's Prompt API on localhost or HTTPS. In Chrome versions that require the experimental flag, enable `chrome://flags/#prompt-api-for-gemini-nano-multimodal-input` and relaunch. The first on-device request may download the model. Once the SDK and page are loaded and Nano is available, local inference can run offline. [Firebase hybrid setup](https://firebase.google.com/docs/ai-logic/hybrid/web/get-started) · [Chrome Prompt API requirements](https://developer.chrome.com/docs/ai/prompt-api#hardware-requirements)
 
-Cloud mode and Auto's cloud fallback work in modern browsers with an internet connection, including browsers without Nano. Draftline loads Firebase JS SDK 12.6.0 from Google's CDN. Firebase AI Logic handles cloud requests to `gemini-2.5-flash-lite`, and App Check contacts Firebase and reCAPTCHA for attestation.
+Cloud mode and Auto's cloud fallback work in modern browsers with an internet connection, including browsers without Nano. Draftline loads Firebase JS SDK 12.6.0 from Google's CDN. Firebase AI Logic handles cloud requests to `gemini-3.5-flash-lite`, and App Check contacts Firebase and reCAPTCHA for attestation.
 
 ## History
 
